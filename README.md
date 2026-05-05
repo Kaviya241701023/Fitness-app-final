@@ -1,1 +1,2 @@
-# Fitness-app-final
+# FitVerse AI
+Starter project
